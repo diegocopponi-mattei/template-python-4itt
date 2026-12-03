@@ -13,5 +13,5 @@
       ]
     }
   },
-  "postCreateCommand": "code --uninstall-extension ms-python.vscode-pylance || true"
+  "postCreateCommand": "pip install pytest && (code --uninstall-extension ms-python.vscode-pylance || true)"
 }
